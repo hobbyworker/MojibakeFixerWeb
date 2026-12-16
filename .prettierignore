@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+coverage/
+package-lock.json
+
+# A copy of DevGuide's original, replaced by its sync tool — never edited here.
+scripts/check-layers.mjs

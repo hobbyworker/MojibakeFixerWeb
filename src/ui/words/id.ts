@@ -1,0 +1,102 @@
+import type { Words } from "./en";
+
+export const id: Words = {
+    tabsLabel: "Bagian",
+    tabFix: "Perbaiki teks",
+    tabExplain: "Panduan",
+    dropHere: "Lepaskan untuk membuka file",
+
+    language: "Bahasa asli",
+    languageHint: "Bahasa teks sebelum rusak. Dengan bahasa yang tepat, teks aslinya lebih cepat ditemukan.",
+    languagePage: "Bahasa halaman ({name})",
+    languageAny: "Bahasa apa pun",
+
+    fixIntro:
+        "Tempel teks yang rusak, atau buka file yang hurufnya tampak rusak, untuk mengembalikannya ke teks aslinya.",
+    input: "Teks rusak",
+    inputPlaceholder: "Tempel teks rusak di sini, atau lepaskan file.",
+    tryLabel: "Coba contoh:",
+    clearText: "Hapus",
+    longText: "Teks panjang",
+    textLength: "{count} karakter",
+    working: "Mencari teks aslinya…",
+    failed: "Tidak dapat memeriksa teks ini.",
+    retry: "Coba lagi",
+    privacy: "Teks dan file Anda tetap di perangkat ini — tidak ada yang dikirim atau disimpan.",
+
+    candidates: "Kemungkinan hasil",
+    likeliest: "Paling mungkin",
+    unsure: "Tidak ada hasil yang menonjol. Periksa hasilnya satu per satu untuk menemukan yang benar.",
+    intact: "Teks ini tampaknya tidak rusak.",
+    showAnyway: "Tetap tampilkan hasil ({count})",
+    lost: "Beberapa karakter sudah hilang sebelum teks sampai di sini — teks tidak dapat dipulihkan sepenuhnya.",
+    noCandidates: "Tidak ditemukan cara untuk memulihkannya.",
+    more: "Tampilkan {count} lagi",
+    fewer: "Tampilkan lebih sedikit",
+    copy: "Salin",
+    copyRank: "Salin hasil {rank}",
+    copied: "Disalin",
+    copyFailed: "Tidak dapat menyalin. Pilih teksnya, lalu salin sendiri.",
+    cut: "Hanya {count} karakter pertama yang ditampilkan. Saat disalin, seluruh teks ikut tersalin.",
+
+    causeFirst: "Ditulis dalam {written}, dibaca sebagai {read}.",
+    causeAgain: "Lalu disimpan sebagai {written} dan dibaca lagi sebagai {read}.",
+    causeComposed: "Hurufnya disimpan dalam bentuk terurai (NFD) dan kini disatukan kembali.",
+    alike: "{count} kombinasi lain yang menghasilkan teks yang sama",
+    tagLayers: "Rusak {count} kali",
+    tagLost: "{count} karakter hilang",
+    tagFilled: "{count} karakter tak terlihat dikembalikan",
+    tagEscapes: "Karakter escape yang hilang dikembalikan",
+    tagComposed: "Huruf disatukan",
+
+    signPair:
+        "“{text}” adalah dua karakter yang sudah hilang (�), lalu disimpan sebagai UTF-8 dan dibaca sebagai {charset}. Karakter ini tidak dapat dipulihkan.",
+    signReplacement:
+        "� menandai karakter yang tidak dapat dibaca (ada {count} di sini). Karakter aslinya sudah hilang — jika Anda masih memiliki file aslinya, buka file itu saja.",
+    signQuestion:
+        "Sebanyak {count} tanda tanya ini tampaknya berasal dari karakter yang tidak dapat disimpan oleh set karakternya saat teks disimpan. Karakter itu tidak dapat dipulihkan.",
+
+    manual: "Pilih set karakter sendiri",
+    manualHint:
+        "Jika Anda tahu set karakter yang dipakai untuk menulis teks dan set karakter yang dipakai untuk membacanya.",
+    manualWritten: "Ditulis dalam",
+    manualRead: "Dibaca sebagai",
+    manualWorking: "Membaca…",
+    manualSame: "Teks yang dibaca dengan set karakter yang sama seperti saat ditulis tidak akan rusak.",
+    manualForeign:
+        "Teks ini berisi {count} karakter yang tidak ada di {charset}, jadi teks ini tidak dibaca sebagai {charset}.",
+
+    fileChoose: "Buka file…",
+    fileHint: "Membuka file teks seperti TXT, CSV, SRT, SMI, dan HTML, hingga {limit}.",
+    fileTooLarge: "File yang lebih besar dari {limit} tidak dapat dibuka.",
+    fileUnreadable: "Tidak dapat membaca file. Pilih lagi.",
+    fileReading: "Membaca file…",
+    fileDetecting: "Mencari set karakternya…",
+    fileFailed: "Tidak dapat menemukan set karakternya.",
+    fileEmpty: "File ini kosong.",
+    fileBinary: "Ini tampaknya bukan file teks.",
+    fileAscii:
+        "File ini hanya berisi huruf Latin tanpa aksen, angka, dan simbol. Semua set karakter membacanya dengan cara yang sama, jadi file ini sudah UTF-8 apa adanya.",
+    fileBom: "File {charset} — penanda di awal file (BOM) menunjukkannya.",
+    fileSure: "Ditulis dalam {charset}.",
+    fileUnsure: "Set karakternya tidak jelas. Pilih yang terbaca dengan benar pada pratinjau di bawah.",
+    fileUnicode:
+        "File ini sudah UTF-8. Saat diunduh, BOM hanya ditambahkan atau dihilangkan sesuai pengaturan di bawah.",
+    readings: "Hasil pembacaan",
+    readingAlike: "Sama dengan {names}",
+    readingLost: "{count} karakter tak terbaca",
+    moreReadings: "{count} set karakter lainnya",
+    fewerReadings: "Tampilkan lebih sedikit",
+    preview: "Pratinjau — {charset}",
+    previewLost: "{count} karakter tidak dapat dibaca dengan set karakter ini.",
+    previewCut: "Hanya {count} karakter pertama yang ditampilkan. File unduhan berisi seluruhnya.",
+    bom: "BOM (penanda di awal)",
+    bomHint: "Excel membuka CSV UTF-8 dengan benar jika diawali BOM.",
+    bomAuto: "Hanya CSV dan TSV",
+    bomOn: "Tambahkan",
+    bomOff: "Hilangkan",
+    save: "Unduh sebagai UTF-8",
+    savedName: "Akan disimpan sebagai {name}",
+    saved: "Diunduh",
+    saveFailed: "Tidak dapat mengunduh file.",
+};

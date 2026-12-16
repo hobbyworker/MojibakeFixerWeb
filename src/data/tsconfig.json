@@ -1,0 +1,19 @@
+// The data layer: the ports' implementations in the browser — the decoders, the worker that runs the jobs, files, storage,
+// the clipboard, the page's language and address. It knows the domain. The worker's entry is a project of its own
+// (tsconfig.worker.json).
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": [],
+    "rootDir": ".",
+    "declarationDir": "../../build/tsc/data",
+    "tsBuildInfoFile": "../../build/tsc/data.tsbuildinfo",
+    "paths": { "$domain": ["../domain/index.ts"] }
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["worker.ts"],
+  "references": [{ "path": "../domain" }]
+}

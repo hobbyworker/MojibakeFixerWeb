@@ -1,0 +1,17 @@
+// The worker's entry, a project of its own: the worker's library, where `self` is the worker's scope. The DOM's and the
+// worker's library together do not compile (TS6200), so the data layer's project leaves this file out.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "lib": ["ES2023", "WebWorker"],
+    "types": [],
+    "rootDir": ".",
+    "declarationDir": "../../build/tsc/worker",
+    "tsBuildInfoFile": "../../build/tsc/worker.tsbuildinfo",
+    "paths": { "$domain": ["../domain/index.ts"] }
+  },
+  "files": ["worker.ts"],
+  "references": [{ "path": "./tsconfig.json" }, { "path": "../domain" }]
+}

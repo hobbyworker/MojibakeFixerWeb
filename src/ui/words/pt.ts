@@ -1,0 +1,102 @@
+import type { Words } from "./en";
+
+export const pt: Words = {
+    tabsLabel: "Secções",
+    tabFix: "Reparar texto",
+    tabExplain: "Guia",
+    dropHere: "Largue o ficheiro para o abrir",
+
+    language: "Idioma original",
+    languageHint:
+        "O idioma em que o texto estava antes de se estragar. Com o idioma certo, o original é encontrado mais depressa.",
+    languagePage: "Idioma da página ({name})",
+    languageAny: "Qualquer idioma",
+
+    fixIntro:
+        "Cole um texto mal codificado ou abra um ficheiro cujos caracteres pareçam estragados para recuperar o texto original.",
+    input: "Texto mal codificado",
+    inputPlaceholder: "Cole aqui o texto mal codificado ou largue um ficheiro.",
+    tryLabel: "Experimente um exemplo:",
+    clearText: "Apagar",
+    longText: "Texto longo",
+    textLength: "{count} caracteres",
+    working: "A procurar o original…",
+    failed: "Não foi possível analisar este texto.",
+    retry: "Tentar novamente",
+    privacy: "O seu texto e os seus ficheiros ficam neste dispositivo — nada é enviado nem guardado.",
+
+    candidates: "Resultados possíveis",
+    likeliest: "Mais provável",
+    unsure: "Nenhum resultado se destaca. Veja-os todos para encontrar o certo.",
+    intact: "Este texto não parece mal codificado.",
+    showAnyway: "Mostrar os resultados mesmo assim ({count})",
+    lost: "Perderam-se alguns caracteres antes de o texto chegar aqui — não pode ser recuperado por inteiro.",
+    noCandidates: "Não foi encontrada nenhuma forma de o recuperar.",
+    more: "Mostrar mais {count}",
+    fewer: "Mostrar menos",
+    copy: "Copiar",
+    copyRank: "Copiar o resultado {rank}",
+    copied: "Copiado",
+    copyFailed: "Não foi possível copiar. Selecione o texto e copie-o manualmente.",
+    cut: "Só são mostrados os primeiros {count} caracteres. Ao copiar, copia-se tudo.",
+
+    causeFirst: "Escrito em {written}, lido como {read}.",
+    causeAgain: "Depois guardado em {written} e lido de novo como {read}.",
+    causeComposed: "As letras foram guardadas decompostas (NFD) e são novamente compostas.",
+    alike: "Mais {count} combinações que dão o mesmo texto",
+    tagLayers: "Mal codificado {count} vezes",
+    tagLost: "{count} caracteres perdidos",
+    tagFilled: "{count} caracteres invisíveis repostos",
+    tagEscapes: "Caracteres de escape repostos",
+    tagComposed: "Letras recompostas",
+
+    signPair:
+        "«{text}» são dois caracteres já perdidos (�), guardados em UTF-8 e lidos como {charset}. Não podem ser recuperados.",
+    signReplacement:
+        "� marca um carácter que não pôde ser lido ({count} aqui). O que lá estava perdeu-se — se ainda tiver o ficheiro original, abra-o em vez disso.",
+    signQuestion:
+        "Os {count} pontos de interrogação parecem ser caracteres que não existiam no conjunto de caracteres em que o texto foi guardado. Não podem ser recuperados.",
+
+    manual: "Escolher os conjuntos de caracteres manualmente",
+    manualHint: "Se souber em que conjunto de caracteres o texto foi escrito e em qual foi lido.",
+    manualWritten: "Escrito em",
+    manualRead: "Lido como",
+    manualWorking: "A ler…",
+    manualSame: "Um texto lido no mesmo conjunto de caracteres em que foi escrito não se estraga.",
+    manualForeign:
+        "Este texto tem {count} caracteres que não existem em {charset}, por isso não foi lido como {charset}.",
+
+    fileChoose: "Abrir ficheiro…",
+    fileHint: "Abre ficheiros de texto como TXT, CSV, SRT, SMI e HTML, até {limit}.",
+    fileTooLarge: "Não é possível abrir ficheiros com mais de {limit}.",
+    fileUnreadable: "Não foi possível ler o ficheiro. Escolha-o novamente.",
+    fileReading: "A ler o ficheiro…",
+    fileDetecting: "A procurar o conjunto de caracteres…",
+    fileFailed: "Não foi possível encontrar o conjunto de caracteres.",
+    fileEmpty: "O ficheiro está vazio.",
+    fileBinary: "Não parece ser um ficheiro de texto.",
+    fileAscii:
+        "O ficheiro só contém letras do alfabeto inglês, algarismos e símbolos. Todos os conjuntos de caracteres o leem da mesma forma, por isso já é UTF-8 tal como está.",
+    fileBom: "Um ficheiro {charset} — indica-o a marca no início (BOM).",
+    fileSure: "Escrito em {charset}.",
+    fileUnsure:
+        "Não é claro qual é o conjunto de caracteres. Escolha o que se lê corretamente nas pré-visualizações abaixo.",
+    fileUnicode: "Já está em UTF-8. Ao transferir, apenas se adiciona ou omite o BOM, conforme a opção abaixo.",
+    readings: "Leituras possíveis",
+    readingAlike: "Igual em {names}",
+    readingLost: "{count} caracteres ilegíveis",
+    moreReadings: "Mais {count} conjuntos de caracteres",
+    fewerReadings: "Mostrar menos",
+    preview: "Pré-visualização — {charset}",
+    previewLost: "Há {count} caracteres que não puderam ser lidos neste conjunto de caracteres.",
+    previewCut: "Só são mostrados os primeiros {count} caracteres. A transferência inclui tudo.",
+    bom: "BOM (marca no início)",
+    bomHint: "O Excel abre corretamente um CSV em UTF-8 se começar com um BOM.",
+    bomAuto: "Só CSV e TSV",
+    bomOn: "Adicionar",
+    bomOff: "Omitir",
+    save: "Transferir em UTF-8",
+    savedName: "Será guardado como {name}",
+    saved: "Transferido",
+    saveFailed: "Não foi possível transferir o ficheiro.",
+};

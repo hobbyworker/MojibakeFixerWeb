@@ -1,0 +1,102 @@
+import type { Words } from "./en";
+
+export const sv: Words = {
+    tabsLabel: "Avsnitt",
+    tabFix: "Fixa text",
+    tabExplain: "Guide",
+    dropHere: "Släpp för att öppna filen",
+
+    language: "Ursprungligt språk",
+    languageHint:
+        "Språket texten var skriven på innan den fick konstiga tecken. Med rätt språk hittas originalet lättare.",
+    languagePage: "Sidans språk ({name})",
+    languageAny: "Alla språk",
+
+    fixIntro:
+        "Klistra in text med konstiga tecken, eller öppna en fil där tecknen ser trasiga ut, så får du tillbaka originaltexten.",
+    input: "Text med konstiga tecken",
+    inputPlaceholder: "Klistra in texten med konstiga tecken här, eller släpp en fil.",
+    tryLabel: "Prova:",
+    clearText: "Rensa",
+    longText: "Lång text",
+    textLength: "{count} tecken",
+    working: "Letar efter originalet…",
+    failed: "Det gick inte att söka igenom texten.",
+    retry: "Försök igen",
+    privacy: "Din text och dina filer stannar på den här enheten — inget skickas eller sparas.",
+
+    candidates: "Förslag",
+    likeliest: "Mest sannolik",
+    unsure: "Inget förslag sticker ut. Gå igenom dem och hitta det rätta.",
+    intact: "Den här texten verkar inte ha konstiga tecken.",
+    showAnyway: "Visa förslag ändå ({count})",
+    lost: "Några tecken gick förlorade innan texten kom hit — den kan inte återställas helt.",
+    noCandidates: "Hittade inget sätt att återställa texten.",
+    more: "Visa {count} till",
+    fewer: "Visa färre",
+    copy: "Kopiera",
+    copyRank: "Kopiera förslag {rank}",
+    copied: "Kopierat",
+    copyFailed: "Det gick inte att kopiera. Markera texten och kopiera den själv.",
+    cut: "Bara de första {count} tecknen visas. Allt kommer med när du kopierar.",
+
+    causeFirst: "Skriven i {written}, läst som {read}.",
+    causeAgain: "Sedan sparad som {written} och läst som {read} igen.",
+    causeComposed: "Bokstäverna var lagrade isärtagna (NFD) och har satts ihop igen.",
+    alike: "{count} andra vägar till samma text",
+    tagLayers: "Förvanskad {count} gånger",
+    tagLost: "{count} tecken förlorade",
+    tagFilled: "{count} osynliga tecken återställda",
+    tagEscapes: "Saknade escape-tecken återställda",
+    tagComposed: "Bokstäver ihopsatta",
+
+    signPair:
+        "”{text}” är två tecken som redan hade gått förlorade (�), sparade som UTF-8 och lästa som {charset}. De går inte att få tillbaka.",
+    signReplacement:
+        "� står för ett tecken som inte kunde läsas ({count} här). Det som stod där är borta — om du fortfarande har originalfilen kan du öppna den i stället.",
+    signQuestion:
+        "De {count} frågetecknen ser ut att vara tecken som teckenuppsättningen inte kunde lagra när texten sparades. De går inte att få tillbaka.",
+
+    manual: "Välj teckenuppsättningar själv",
+    manualHint: "När du vet vilken teckenuppsättning texten skrevs i och vilken den lästes som.",
+    manualWritten: "Skriven i",
+    manualRead: "Läst som",
+    manualWorking: "Läser…",
+    manualSame: "En text som läses i samma teckenuppsättning som den skrevs i får inga konstiga tecken.",
+    manualForeign: "Texten har {count} tecken som inte finns i {charset}, så den lästes inte som {charset}.",
+
+    fileChoose: "Öppna fil…",
+    fileHint: "Öppnar textfiler som TXT, CSV, SRT, SMI och HTML, upp till {limit}.",
+    fileTooLarge: "Filer som är större än {limit} kan inte öppnas.",
+    fileUnreadable: "Det gick inte att läsa filen. Välj den igen.",
+    fileReading: "Läser filen…",
+    fileDetecting: "Tar reda på teckenuppsättningen…",
+    fileFailed: "Det gick inte att hitta teckenuppsättningen.",
+    fileEmpty: "Filen är tom.",
+    fileBinary: "Det här ser inte ut som en textfil.",
+    fileAscii:
+        "Filen innehåller bara engelska bokstäver, siffror och symboler. Alla teckenuppsättningar läser den likadant, så den är redan UTF-8 som den är.",
+    fileBom: "En {charset}-fil — det visar markeringen i början (BOM).",
+    fileSure: "Skriven i {charset}.",
+    fileUnsure:
+        "Det är oklart vilken teckenuppsättning det här är. Välj den som läses rätt i förhandsvisningarna nedan.",
+    fileUnicode:
+        "Filen är redan UTF-8. Vid nedladdning läggs bara BOM till eller tas bort, enligt inställningen nedan.",
+    readings: "Tolkningar",
+    readingAlike: "Samma i {names}",
+    readingLost: "{count} tecken oläsliga",
+    moreReadings: "{count} teckenuppsättningar till",
+    fewerReadings: "Visa färre",
+    preview: "Förhandsvisning — {charset}",
+    previewLost: "{count} tecken kunde inte läsas i den här teckenuppsättningen.",
+    previewCut: "Bara de första {count} tecknen visas. Nedladdningen innehåller allt.",
+    bom: "BOM (markering i början)",
+    bomHint: "Excel öppnar en UTF-8-CSV som den är när den börjar med en BOM.",
+    bomAuto: "Bara CSV och TSV",
+    bomOn: "Lägg till",
+    bomOff: "Utelämna",
+    save: "Ladda ned som UTF-8",
+    savedName: "Sparas som {name}",
+    saved: "Nedladdad",
+    saveFailed: "Det gick inte att ladda ned filen.",
+};

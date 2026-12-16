@@ -1,0 +1,17 @@
+// The presentation: state, what is shown and when, as stores the interface subscribes to. ES2023 only — it knows the
+// domain and nothing of the browser or of Svelte.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "lib": ["ES2023"],
+    "types": [],
+    "rootDir": ".",
+    "declarationDir": "../../build/tsc/presentation",
+    "tsBuildInfoFile": "../../build/tsc/presentation.tsbuildinfo",
+    "paths": { "$domain": ["../domain/index.ts"] }
+  },
+  "include": ["**/*.ts"],
+  "references": [{ "path": "../domain" }]
+}

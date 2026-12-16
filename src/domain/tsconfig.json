@@ -1,0 +1,15 @@
+// The domain: rules, entities, use cases and ports. ES2023 only — no DOM, no package, no other layer. Reading bytes as text
+// and the tables made from it are the browser's, so they come in through ports.
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "lib": ["ES2023"],
+    "types": [],
+    "rootDir": ".",
+    "declarationDir": "../../build/tsc/domain",
+    "tsBuildInfoFile": "../../build/tsc/domain.tsbuildinfo"
+  },
+  "include": ["**/*.ts"]
+}

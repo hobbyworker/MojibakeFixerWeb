@@ -1,0 +1,30 @@
+{
+  "name": "mojibake-fixer-web",
+  "version": "1.0.0",
+  "description": "Turns garbled text (mojibake) back into what was written — every charset the browser reads, in the browser",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "check": "prettier --check . && svelte-check --fail-on-warnings && svelte-check --fail-on-warnings --tsconfig tests/tsconfig.json && tsc -b tsconfig.layers.json && node scripts/check-layers.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "@types/node": "24.19.5",
+    "prettier": "3.10.2",
+    "prettier-plugin-svelte": "4.2.0",
+    "svelte": "5.60.2",
+    "svelte-check": "4.8.0",
+    "typescript": "6.0.3",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}

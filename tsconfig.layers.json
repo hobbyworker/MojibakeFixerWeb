@@ -1,0 +1,12 @@
+// The inner three layers, a project each (`tsc -b tsconfig.layers.json`): the domain and the presentation have no DOM in
+// their library, so a page, a decoder or a timer named there doesn't compile, and each may import only what it references.
+// The interface and the app are .svelte and .ts together, which svelte-check reads (tsconfig.json).
+{
+  "files": [],
+  "references": [
+    { "path": "src/domain" },
+    { "path": "src/data" },
+    { "path": "src/data/tsconfig.worker.json" },
+    { "path": "src/presentation" }
+  ]
+}

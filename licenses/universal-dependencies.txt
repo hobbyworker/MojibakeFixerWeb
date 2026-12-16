@@ -1,0 +1,23 @@
+The order of Hangul syllables and of Han characters (src/domain/hangul.ts, src/domain/han.ts)
+
+The order of the Hangul syllables in src/domain/hangul.ts and of the Han characters in src/domain/han.ts, most frequent
+first, was counted by hobbyworker on 2026-12-17 over the sentences of five treebanks of Universal Dependencies
+(https://universaldependencies.org/):
+
+- UD_Korean-Kaist, commit 74e5160f76 — https://github.com/UniversalDependencies/UD_Korean-Kaist
+  Contributors: Choi, Jinho; Han, Na-Rae; Hwang, Jena; Chun, Jayeol (original treebank contributors: Choi, Key-Sun)
+- UD_Korean-GSD, commit e2f8773ea4 — https://github.com/UniversalDependencies/UD_Korean-GSD
+  Contributors: McDonald, Ryan; Nivre, Joakim; Zeman, Daniel; Choi, Jinho; Han, Na-Rae; Hwang, Jena; Chun, Jayeol
+  (original treebank contributors: LaMontagne, Adam; Souček, Milan; Järvinen, Timo; Radici, Alessandra)
+- UD_Japanese-GSD, commit c662dc96ed — https://github.com/UniversalDependencies/UD_Japanese-GSD
+  Contributors: Omura, Mai; Miyao, Yusuke; Kanayama, Hiroshi; Matsuda, Hiroshi; Wakasa, Aya; Yamashita, Kayo; Asahara,
+  Masayuki; Tanaka, Takaaki; Murawaki, Yugo; Matsumoto, Yuji; Mori, Shinsuke; Uematsu, Sumire; McDonald, Ryan; Nivre,
+  Joakim; Zeman, Daniel
+- UD_Chinese-GSDSimp, commit b79a1c2f7b — https://github.com/UniversalDependencies/UD_Chinese-GSDSimp
+  Contributors: Qi, Peng; Yasuoka, Koichi
+- UD_Chinese-GSD, commit d01c0c04c7 — https://github.com/UniversalDependencies/UD_Chinese-GSD
+  Contributors: Shen, Mo; McDonald, Ryan; Zeman, Daniel; Qi, Peng
+
+Only the order is kept, none of the treebanks' sentences. The treebanks are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International license, and so is this order: CC-BY-SA-4.0.txt, beside this file, and
+https://creativecommons.org/licenses/by-sa/4.0/legalcode

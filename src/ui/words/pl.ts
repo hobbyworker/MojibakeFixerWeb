@@ -1,0 +1,102 @@
+import type { Words } from "./en";
+
+export const pl: Words = {
+    tabsLabel: "Sekcje",
+    tabFix: "Napraw tekst",
+    tabExplain: "Przewodnik",
+    dropHere: "Upuść, aby otworzyć plik",
+
+    language: "Język oryginału",
+    languageHint:
+        "Język, w którym był tekst, zanim pojawiły się krzaczki. Właściwy język pozwala szybciej znaleźć oryginał.",
+    languagePage: "Język strony ({name})",
+    languageAny: "Dowolny język",
+
+    fixIntro:
+        "Wklej tekst z krzaczkami albo otwórz plik, w którym znaki wyglądają na zepsute, a odzyskasz oryginalny tekst.",
+    input: "Tekst z krzaczkami",
+    inputPlaceholder: "Wklej tutaj tekst z krzaczkami albo upuść plik.",
+    tryLabel: "Wypróbuj:",
+    clearText: "Wyczyść",
+    longText: "Długi tekst",
+    textLength: "Znaki: {count}",
+    working: "Szukanie oryginału…",
+    failed: "Wyszukiwanie dla tego tekstu nie powiodło się.",
+    retry: "Spróbuj ponownie",
+    privacy: "Tekst i pliki pozostają na tym urządzeniu — nic nie jest wysyłane ani zapisywane.",
+
+    candidates: "Wyniki",
+    likeliest: "Najbardziej prawdopodobny",
+    unsure: "Żaden wynik się nie wyróżnia. Przejrzyj je, aby znaleźć właściwy.",
+    intact: "W tym tekście nie widać krzaczków.",
+    showAnyway: "Pokaż wyniki mimo to ({count})",
+    lost: "Część znaków zginęła, zanim tekst tu trafił — nie da się go odzyskać w całości.",
+    noCandidates: "Nie znaleziono sposobu na odzyskanie tekstu.",
+    more: "Pokaż więcej ({count})",
+    fewer: "Pokaż mniej",
+    copy: "Kopiuj",
+    copyRank: "Kopiuj wynik {rank}",
+    copied: "Skopiowano",
+    copyFailed: "Nie udało się skopiować — zaznacz tekst i skopiuj go ręcznie.",
+    cut: "Pokazano tylko początkowe znaki: {count}. Skopiowany zostanie cały tekst.",
+
+    causeFirst: "Zapisany w {written}, odczytany jako {read}.",
+    causeAgain: "Potem zapisany jako {written} i ponownie odczytany jako {read}.",
+    causeComposed: "Litery były zapisane w rozłożonej postaci (NFD) i zostają z powrotem złożone.",
+    alike: "Inne drogi do tego samego tekstu: {count}",
+    tagLayers: "Zniekształcony {count} razy",
+    tagLost: "Utracone znaki: {count}",
+    tagFilled: "Uzupełnione niewidoczne znaki: {count}",
+    tagEscapes: "Uzupełnione brakujące znaki ucieczki",
+    tagComposed: "Litery złożone",
+
+    signPair:
+        "„{text}” to dwa znaki, które zginęły już wcześniej (�), zapisane jako UTF-8 i odczytane jako {charset}. Nie da się ich przywrócić.",
+    signReplacement:
+        "� oznacza znak, którego nie udało się odczytać (tutaj: {count}). Tego, co tam było, już nie ma — jeśli masz jeszcze oryginalny plik, otwórz właśnie jego.",
+    signQuestion:
+        "Znaki zapytania (tutaj: {count}) to najpewniej znaki, których nie było w zestawie znaków użytym przy zapisie tekstu. Nie da się ich przywrócić.",
+
+    manual: "Wybierz zestawy znaków samodzielnie",
+    manualHint: "Gdy wiesz, w jakim zestawie znaków tekst został zapisany i w jakim został odczytany.",
+    manualWritten: "Zapisany w",
+    manualRead: "Odczytany jako",
+    manualWorking: "Odczytywanie…",
+    manualSame: "Tekst odczytany w tym samym zestawie znaków, w którym go zapisano, nie zamienia się w krzaczki.",
+    manualForeign:
+        "Ten tekst zawiera znaki, których nie ma w zestawie {charset} (liczba: {count}), więc nie został odczytany jako {charset}.",
+
+    fileChoose: "Otwórz plik…",
+    fileHint: "Otwiera pliki tekstowe, takie jak TXT, CSV, SRT, SMI i HTML, do {limit}.",
+    fileTooLarge: "Nie można otworzyć plików większych niż {limit}.",
+    fileUnreadable: "Nie udało się odczytać pliku. Wybierz go ponownie.",
+    fileReading: "Odczytywanie pliku…",
+    fileDetecting: "Rozpoznawanie zestawu znaków…",
+    fileFailed: "Nie udało się rozpoznać zestawu znaków.",
+    fileEmpty: "Plik jest pusty.",
+    fileBinary: "To nie wygląda na plik tekstowy.",
+    fileAscii:
+        "Plik zawiera tylko litery alfabetu angielskiego, cyfry i symbole. Każdy zestaw znaków odczytuje go tak samo, więc już teraz jest w UTF-8.",
+    fileBom: "Plik {charset} — wskazuje na to znacznik na jego początku (BOM).",
+    fileSure: "Zapisany w {charset}.",
+    fileUnsure:
+        "Nie wiadomo na pewno, który to zestaw znaków. Wybierz ten, w którym tekst w podglądach poniżej czyta się poprawnie.",
+    fileUnicode: "To już jest UTF-8. Pobranie tylko doda lub pominie BOM, zgodnie z ustawieniem poniżej.",
+    readings: "Odczyty",
+    readingAlike: "Tak samo w {names}",
+    readingLost: "Nieczytelne znaki: {count}",
+    moreReadings: "Więcej zestawów znaków ({count})",
+    fewerReadings: "Pokaż mniej",
+    preview: "Podgląd — {charset}",
+    previewLost: "Znaki, których nie udało się odczytać w tym zestawie: {count}.",
+    previewCut: "Pokazano tylko początkowe znaki: {count}. Pobrany plik zawiera całość.",
+    bom: "BOM (znacznik na początku)",
+    bomHint: "Excel poprawnie otwiera plik CSV w UTF-8, gdy zaczyna się on od BOM.",
+    bomAuto: "Tylko CSV i TSV",
+    bomOn: "Dodaj",
+    bomOff: "Pomiń",
+    save: "Pobierz jako UTF-8",
+    savedName: "Zapisano jako {name}",
+    saved: "Pobrano",
+    saveFailed: "Nie udało się pobrać pliku.",
+};
